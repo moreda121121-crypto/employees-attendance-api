@@ -1,0 +1,6 @@
+@CIB_HostAddress = http://localhost:5058
+
+GET {{CIB_HostAddress}}//
+Accept: application/json
+
+###
